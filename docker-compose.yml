@@ -1,0 +1,14 @@
+services:
+  mcq-portal:
+    build: .
+    image: instant-mcq-portal:latest
+    container_name: instant-mcq-portal
+    ports: ["3000:3000"]
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOST: "0.0.0.0"
+      DATABASE_PATH: /app/data/portal.db
+      ORIGIN: http://172.17.11.19:3000
+    volumes: ["./data:/app/data"]
+    restart: unless-stopped

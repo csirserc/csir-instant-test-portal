@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* ---- Material Design 3 tonal tokens (Tailwind v4 theme) ---- */
+@theme {
+  --font-sans: "Roboto", "Noto Sans", ui-sans-system, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-md-primary: #1a56db;
+  --color-md-on-primary: #ffffff;
+  --color-md-primary-container: #dbeafe;
+  --color-md-on-primary-container: #0f296b;
+  --color-md-secondary: #475569;
+  --color-md-secondary-container: #e2e8f0;
+  --color-md-tertiary: #0d9488;
+  --color-md-tertiary-container: #ccfbf1;
+  --color-md-surface: #f8fafc;
+  --color-md-surface-container-low: #ffffff;
+  --color-md-surface-container: #f1f5f9;
+  --color-md-outline: #cbd5e1;
+  --color-md-outline-variant: #e2e8f0;
+  --color-md-error: #dc2626;
+  --color-md-error-container: #fee2e2;
+  --color-md-success: #15803d;
+  --color-md-success-container: #dcfce7;
+}
+
+/* Same tokens as CSS variables — Admin Settings overrides --md-primary at runtime */
+:root {
+  --md-primary: #1a56db;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #dbeafe;
+  --md-on-primary-container: #0f296b;
+  --md-secondary: #475569;
+  --md-secondary-container: #e2e8f0;
+  --md-tertiary: #0d9488;
+  --md-tertiary-container: #ccfbf1;
+  --md-surface: #f8fafc;
+  --md-surface-container-low: #ffffff;
+  --md-surface-container: #f1f5f9;
+  --md-outline: #cbd5e1;
+  --md-outline-variant: #e2e8f0;
+  --md-error: #dc2626;
+  --md-error-container: #fee2e2;
+  --md-success: #15803d;
+  --md-success-container: #dcfce7;
+  --accent: #1a56db;
+  --accent-2: #0d9488;
+}
+
+@layer base {
+  html { font-family: var(--font-sans); }
+  body {
+    background-color: var(--md-surface);
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection { background: var(--md-primary-container); }
+}
+
+@media print {
+  @page { size: A4 portrait; margin: 12mm; }
+  .no-print { display: none !important; }
+}

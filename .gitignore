@@ -1,0 +1,17 @@
+node_modules/
+.svelte-kit/
+build/
+portal.db*
+data/
+.env
+static/uploads/*
+!static/uploads/.gitkeep
+node_modules/
+.svelte-kit/
+build/
+portal.db*
+data/
+.env
+tests/node_modules/
+tests/tests/
+id_test.pem
